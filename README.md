@@ -35,6 +35,10 @@ FactoryMind AI has been tested using two simulated machine operating scenarios.
 
 ![FactoryMind AI System Architecture](docs/FactoryMind-System-Architecture.png)
 
+## Agent Workflow
+
+![FactoryMind AI Agent Workflow](docs/FactoryMind-Agent-Workflow.png)
+
 ## Project Overview
 
 FactoryMind AI demonstrates how multiple specialized AI agents can collaborate to monitor simulated factory operations and support maintenance decisions.
