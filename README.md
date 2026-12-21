@@ -2,7 +2,7 @@
 
 A lightweight, laptop-friendly multi-agent AI prototype that simulates smart factory operations, detects abnormal machine conditions, predicts equipment risks, and generates maintenance recommendations.
 
-# Live Application
+## Live Application
 
 Try FactoryMind AI here:
 
