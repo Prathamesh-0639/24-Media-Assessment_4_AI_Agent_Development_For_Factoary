@@ -94,8 +94,8 @@ FactoryMind-AI/
 **1. Clone the repository**
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd FactoryMind-AI
+git clone https://github.com/Prathamesh-0639/24-Media-Assessment_4_AI_Agent_Development_For_Factoary.git
+cd 24-Media-Assessment_4_AI_Agent_Development_For_Factoary
 ```
 
 **2. Create and activate a virtual environment**
