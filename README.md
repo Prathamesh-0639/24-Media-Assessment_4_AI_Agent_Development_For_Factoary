@@ -31,6 +31,10 @@ FactoryMind AI has been tested using two simulated machine operating scenarios.
 
 📄 [View Abnormal Scenario Report](docs/FactoryMind-Abnormal-Scenario.pdf)
 
+## System Architecture
+
+![FactoryMind AI System Architecture](docs/FactoryMind-System-Architecture.png)
+
 ## Project Overview
 
 FactoryMind AI demonstrates how multiple specialized AI agents can collaborate to monitor simulated factory operations and support maintenance decisions.
