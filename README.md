@@ -82,6 +82,7 @@ FactoryMind-AI/
 │   └── factory_simulator.py
 ├── tests/
 ├── data/
+├── docs/
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
