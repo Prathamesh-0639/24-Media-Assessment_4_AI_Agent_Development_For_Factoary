@@ -8,7 +8,28 @@ Try FactoryMind AI here:
 
 https://factory-mind-ai.streamlit.app/
 
-FactoryMind AI is a lightweight, laptop-friendly multi-agent AI prototype that simulates smart factory operations, detects abnormal machine conditions, evaluates equipment risks, and generates maintenance recommendations.
+## Project Demonstration Reports
+
+FactoryMind AI has been tested using two simulated machine operating scenarios.
+
+### 1. Normal Machine Operation
+
+- Machine ID: M-01
+- Risk Level: LOW
+- Risk Score: 0/100
+- Approval Status: NOT_REQUIRED
+
+📄 [View Normal Scenario Report](docs/FactoryMind-Normal-Scenario.pdf)
+
+### 2. Abnormal Machine Operation
+
+- Machine ID: M-02
+- Risk Level: HIGH
+- Risk Score: 73/100
+- Detected Issues: High temperature and high vibration
+- Approval Status: PENDING
+
+📄 [View Abnormal Scenario Report](docs/FactoryMind-Abnormal-Scenario.pdf)
 
 ## Project Overview
 
