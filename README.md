@@ -2,6 +2,14 @@
 
 A lightweight, laptop-friendly multi-agent AI prototype that simulates smart factory operations, detects abnormal machine conditions, predicts equipment risks, and generates maintenance recommendations.
 
+# Live Application
+
+Try FactoryMind AI here:
+
+https://factory-mind-ai.streamlit.app/
+
+FactoryMind AI is a lightweight, laptop-friendly multi-agent AI prototype that simulates smart factory operations, detects abnormal machine conditions, evaluates equipment risks, and generates maintenance recommendations.
+
 ## Project Overview
 
 FactoryMind AI demonstrates how multiple specialized AI agents can collaborate to monitor simulated factory operations and support maintenance decisions.
